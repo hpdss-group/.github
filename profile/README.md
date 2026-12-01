@@ -13,14 +13,17 @@
 
 ## English
 
-We are the High-Performance Data Systems and Software (HPDSS) Group at the Institute of Computing Technology, Chinese Academy of Sciences (CAS-ICT). We build system software for efficient large-scale AI training and inference. Our primary projects reduce communication costs through collective communication compression for distributed training and KV cache compression for LLM serving.
+We are the High-Performance Data Systems and Software (HPDSS) Group at the Institute of Computing Technology, Chinese Academy of Sciences (CAS-ICT). We build system software for large-scale AI training and inference. In distributed training, we develop collective communication libraries, measure the impact of compression, and diagnose communication slowdowns and hangs. In LLM serving, we reduce the cost of moving KV caches. We also develop scientific data compression software through OpenSDC.
 
-### Communication Compression for Distributed Training
+### Collective Communication for Distributed Training
 
 | Project | Role | Description |
 | --- | --- | --- |
 | [**COCCL**](https://github.com/hpdss-group/COCCL) | Communication library | A collective communication library that combines compression and precision control to reduce data movement during distributed training. |
 | [**CC-Bench**](https://github.com/hpdss-group/CC-Bench) | Benchmark | A benchmark suite for evaluating compression in collective communication across HPC and AI workloads. |
+| [**CCL-D**](https://github.com/hpdss-group/CCL-D) | Fault diagnosis | Detects slow or stalled collectives and identifies the ranks involved. Experimental NCCL and RCCL implementations. [PPoPP 2026 Best Paper Nominee](https://ppopp26.sigplan.org/details/PPoPP-2026-papers/19/CCL-D-A-High-Precision-Diagnostic-System-for-Slow-and-Hang-Anomalies-in-Large-Scale-). |
+
+Our next step is to connect rank-level diagnosis with recovery in distributed training.
 
 ### KV Cache Compression for LLM Serving
 
@@ -36,10 +39,6 @@ We are the High-Performance Data Systems and Software (HPDSS) Group at the Insti
 | [**ENEC**](https://github.com/hpdss-group/ENEC) | Model weight compression | Lossless compression of AI model weights optimized for Ascend NPUs, reducing the volume of weight data transferred during inference. |
 | [**ElasticMM**](https://github.com/hpdss-group/ElasticMM) | Multimodal serving system | An elastic serving system for multimodal LLMs that decouples inference stages and adapts resource allocation to requests with different modality mixes. |
 
-### Future Work
-
-We plan to expand our work on fault-tolerant collective communication and recovery for distributed AI training.
-
 ### Scientific Data Compression
 
 Our scientific data compression software is available through [**OpenSDC**](https://github.com/opensdc-org), an open community for scientific data compression.
@@ -50,14 +49,17 @@ Our scientific data compression software is available through [**OpenSDC**](http
 
 ## 中文
 
-我们是中国科学院计算技术研究所高性能数据系统与基础软件课题组（HPDSS），致力于研发支撑大规模 AI 训练与推理的高效基础软件。当前重点是分布式训练的集合通信压缩和大模型推理的 KV 缓存压缩，以降低数据传输开销。
+我们是中国科学院计算技术研究所高性能数据系统与基础软件课题组（HPDSS），致力于研发支撑大规模 AI 训练与推理的高效基础软件。在分布式训练中，我们开发集合通信库，评测压缩对通信性能的影响，并诊断通信变慢或挂起的原因。在大模型推理中，我们通过压缩 KV 缓存降低传输开销。课题组也通过 OpenSDC 开发和推广科学数据压缩软件。
 
-### 分布式训练通信压缩
+### 分布式训练中的集合通信
 
 | 项目 | 类型 | 简介 |
 | --- | --- | --- |
 | [**COCCL**](https://github.com/hpdss-group/COCCL) | 通信库 | 将压缩与精度控制融入集合通信，减少分布式训练中的数据传输量。 |
 | [**CC-Bench**](https://github.com/hpdss-group/CC-Bench) | 基准评测 | 面向高性能计算和 AI 工作负载，评估在集合通信中使用压缩的效果。 |
+| [**CCL-D**](https://github.com/hpdss-group/CCL-D) | 故障诊断 | 检测集合通信变慢或挂起，并定位相关进程（rank）。仓库提供基于 NCCL 和 RCCL 的实验实现。获 [PPoPP 2026 最佳论文奖提名](https://ppopp26.sigplan.org/details/PPoPP-2026-papers/19/CCL-D-A-High-Precision-Diagnostic-System-for-Slow-and-Hang-Anomalies-in-Large-Scale-)。 |
+
+后续将研究如何利用进程级诊断结果指导分布式训练的故障恢复。
 
 ### 大模型推理 KV 缓存压缩
 
@@ -72,10 +74,6 @@ Our scientific data compression software is available through [**OpenSDC**](http
 | --- | --- | --- |
 | [**ENEC**](https://github.com/hpdss-group/ENEC) | 模型权重压缩 | 面向昇腾 NPU 优化的模型权重无损压缩技术，可减少推理过程中的权重传输量。 |
 | [**ElasticMM**](https://github.com/hpdss-group/ElasticMM) | 多模态推理系统 | 解耦多模态大模型的推理阶段，根据不同模态的请求动态分配资源。 |
-
-### 后续研究方向
-
-后续将拓展分布式 AI 训练中的集合通信容错与故障恢复研究。
 
 ### 科学数据压缩
 
