@@ -3,7 +3,7 @@
 # CAS-ICT HPDSS Group
 
 **High-Performance Data Systems and Software**  
-**高性能数据系统与基础软件课题组**
+**高性能数据系统与软件课题组**
 
 [English](#english) · [中文](#中文) · [OpenSDC](https://github.com/opensdc-org)
 
@@ -30,7 +30,7 @@ Our next step is to connect rank-level diagnosis with recovery in distributed tr
 | Project | Role | Description |
 | --- | --- | --- |
 | [**KVServe**](https://github.com/hpdss-group/KVServe) | Serving framework | A service-aware KV cache compression framework that reduces transfer bandwidth requirements between prefill and decode workers in disaggregated LLM serving. |
-| [**KVCompBench**](https://github.com/hpdss-group/KVCompBench) | Benchmark | A benchmark suite for evaluating and comparing KV cache compression methods. |
+| [**KVCompBench**](https://github.com/hpdss-group/KVCompBench) | Benchmark | Lossless KV cache compression benchmark with preprocessing auto-selection and an [interactive online report](https://hpdss-group.github.io/KVCompBench/). |
 
 ### Other ML Systems Projects
 
@@ -49,7 +49,7 @@ Our scientific data compression software is available through [**OpenSDC**](http
 
 ## 中文
 
-我们是中国科学院计算技术研究所高性能数据系统与基础软件课题组（HPDSS），致力于研发支撑大规模 AI 训练与推理的高效基础软件。在分布式训练中，我们开发集合通信库，评测压缩对通信性能的影响，并诊断通信变慢或挂起的原因。在大模型推理中，我们通过压缩 KV 缓存降低传输开销。课题组也通过 OpenSDC 开发和推广科学数据压缩软件。
+我们是中国科学院计算技术研究所高性能数据系统与软件课题组（HPDSS），致力于研发支撑大规模 AI 训练与推理的高效基础软件。在分布式训练中，我们开发集合通信库，评测压缩对通信性能的影响，并诊断通信变慢或挂起的原因。在大模型推理中，我们通过压缩 KV 缓存降低传输开销。课题组也通过 OpenSDC 开发和推广科学数据压缩软件。
 
 ### 分布式训练中的集合通信
 
@@ -66,7 +66,7 @@ Our scientific data compression software is available through [**OpenSDC**](http
 | 项目 | 类型 | 简介 |
 | --- | --- | --- |
 | [**KVServe**](https://github.com/hpdss-group/KVServe) | 推理系统框架 | 面向预填充与解码分离的大模型推理服务，按服务需求压缩 KV 缓存，降低两阶段之间的数据传输带宽需求。 |
-| [**KVCompBench**](https://github.com/hpdss-group/KVCompBench) | 基准评测 | 用于评测和比较 KV 缓存压缩方法。 |
+| [**KVCompBench**](https://github.com/hpdss-group/KVCompBench) | 基准评测 | KV 缓存无损压缩评测基准，含预处理自动配置优选与[在线交互报告](https://hpdss-group.github.io/KVCompBench/)。 |
 
 ### 其他机器学习系统项目
 
