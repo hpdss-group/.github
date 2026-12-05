@@ -30,7 +30,7 @@ When a rank in a large training job slows down, hangs, or fails, CCL-D pinpoints
 | Project | Role | Description |
 | --- | --- | --- |
 | [**CCL-D**](https://github.com/hpdss-group/CCL-D) | Fault diagnosis | Detects slow or stalled collectives and identifies the ranks involved. Experimental NCCL and RCCL implementations. [PPoPP 2026 Best Paper Nominee](https://ppopp26.sigplan.org/details/PPoPP-2026-papers/19/CCL-D-A-High-Precision-Diagnostic-System-for-Slow-and-Hang-Anomalies-in-Large-Scale-). |
-| [**FTCCL**](https://github.com/hpdss-group/FTCCL) | Fault recovery | A fault-tolerant collective communication framework that recovers training after a rank failure instead of losing the run — checkpoint restart, bypass, or migration to a spare device — transparent to the training framework. DCU/RCCL implementation for Megatron-LM jobs. |
+| [**FTCCL**](https://github.com/hpdss-group/FTCCL) | Fault recovery | Recovers distributed training after a rank failure — checkpoint restart, bypass, or migration to a spare device — transparent to the training framework. DCU/RCCL implementation for Megatron-LM jobs. |
 
 ### KV Cache Compression for LLM Serving
 
