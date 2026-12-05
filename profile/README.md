@@ -21,9 +21,16 @@ We are the High-Performance Data Systems and Software (HPDSS) Group at the Insti
 | --- | --- | --- |
 | [**COCCL**](https://github.com/hpdss-group/COCCL) | Communication library | A collective communication library that combines compression and precision control to reduce data movement during distributed training. |
 | [**CC-Bench**](https://github.com/hpdss-group/CC-Bench) | Benchmark | A benchmark suite for evaluating compression in collective communication across HPC and AI workloads. |
-| [**CCL-D**](https://github.com/hpdss-group/CCL-D) | Fault diagnosis | Detects slow or stalled collectives and identifies the ranks involved. Experimental NCCL and RCCL implementations. [PPoPP 2026 Best Paper Nominee](https://ppopp26.sigplan.org/details/PPoPP-2026-papers/19/CCL-D-A-High-Precision-Diagnostic-System-for-Slow-and-Hang-Anomalies-in-Large-Scale-). |
 
-Our next step is to connect rank-level diagnosis with recovery in distributed training.
+
+### Fault Diagnosis and Recovery for Distributed Training
+
+When a rank in a large training job slows down, hangs, or fails, CCL-D pinpoints the ranks involved and FTCCL brings the job back — diagnosis and recovery as one pipeline.
+
+| Project | Role | Description |
+| --- | --- | --- |
+| [**CCL-D**](https://github.com/hpdss-group/CCL-D) | Fault diagnosis | Detects slow or stalled collectives and identifies the ranks involved. Experimental NCCL and RCCL implementations. [PPoPP 2026 Best Paper Nominee](https://ppopp26.sigplan.org/details/PPoPP-2026-papers/19/CCL-D-A-High-Precision-Diagnostic-System-for-Slow-and-Hang-Anomalies-in-Large-Scale-). |
+| [**FTCCL**](https://github.com/hpdss-group/FTCCL) | Fault recovery | A fault-tolerant collective communication framework that recovers training after a rank failure instead of losing the run — checkpoint restart, bypass, or migration to a spare device — transparent to the training framework. DCU/RCCL implementation for Megatron-LM jobs. |
 
 ### KV Cache Compression for LLM Serving
 
@@ -57,9 +64,16 @@ Our scientific data compression software is available through [**OpenSDC**](http
 | --- | --- | --- |
 | [**COCCL**](https://github.com/hpdss-group/COCCL) | 通信库 | 将压缩与精度控制融入集合通信，减少分布式训练中的数据传输量。 |
 | [**CC-Bench**](https://github.com/hpdss-group/CC-Bench) | 基准评测 | 面向高性能计算和 AI 工作负载，评估在集合通信中使用压缩的效果。 |
-| [**CCL-D**](https://github.com/hpdss-group/CCL-D) | 故障诊断 | 检测集合通信变慢或挂起，并定位相关进程（rank）。仓库提供基于 NCCL 和 RCCL 的实验实现。获 [PPoPP 2026 最佳论文奖提名](https://ppopp26.sigplan.org/details/PPoPP-2026-papers/19/CCL-D-A-High-Precision-Diagnostic-System-for-Slow-and-Hang-Anomalies-in-Large-Scale-)。 |
 
-后续将研究如何利用进程级诊断结果指导分布式训练的故障恢复。
+
+### 分布式训练故障诊断与恢复
+
+大规模训练作业中某个 rank 变慢、挂起或故障时，CCL-D 定位相关进程，FTCCL 让作业恢复继续——诊断与恢复形成一条完整链路。
+
+| 项目 | 类型 | 简介 |
+| --- | --- | --- |
+| [**CCL-D**](https://github.com/hpdss-group/CCL-D) | 故障诊断 | 检测集合通信变慢或挂起，并定位相关进程（rank）。仓库提供基于 NCCL 和 RCCL 的实验实现。获 [PPoPP 2026 最佳论文奖提名](https://ppopp26.sigplan.org/details/PPoPP-2026-papers/19/CCL-D-A-High-Precision-Diagnostic-System-for-Slow-and-Hang-Anomalies-in-Large-Scale-)。 |
+| [**FTCCL**](https://github.com/hpdss-group/FTCCL) | 故障恢复 | 容错集合通信框架：rank 故障后不丢整单地恢复训练——从 checkpoint 重启、移除故障副本继续，或迁移到备用设备——恢复对训练框架透明。面向 DCU/RCCL 的实现，集成 Megatron-LM。 |
 
 ### 大模型推理 KV 缓存压缩
 
