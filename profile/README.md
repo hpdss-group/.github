@@ -22,7 +22,7 @@ We are the High-Performance Data Systems and Software (HPDSS) Group at the Insti
 | [**COCCL**](https://github.com/hpdss-group/COCCL) | Communication library | A collective communication library that combines compression and precision control to reduce data movement during distributed training. |
 | [**CC-Bench**](https://github.com/hpdss-group/CC-Bench) | Benchmark | A benchmark suite for evaluating compression in collective communication across HPC and AI workloads. |
 
-[R-COCCL](https://github.com/HYGON-AI/R-COCCL-das), the ROCm/HIP port of COCCL for Hygon DCUs, is open-sourced in the HYGON-AI community of the HYGON Industry Ecological Cooperation Organization (HIECO) as part of Hygon's AI computing software stack; its compression codec plugins are maintained in [coccl-codecs-dcu](https://github.com/hpdss-group/coccl-codecs-dcu).
+**Ports:** [R-COCCL](https://github.com/HYGON-AI/R-COCCL-das) is the ROCm/HIP port of COCCL for Hygon DCUs, open-sourced in the HYGON-AI community of the HYGON Industry Ecological Cooperation Organization (HIECO) as part of Hygon's AI computing software stack; its compression codec plugins are maintained in [coccl-codecs-dcu](https://github.com/hpdss-group/coccl-codecs-dcu).
 
 
 ### Fault Diagnosis and Recovery for Distributed Training
