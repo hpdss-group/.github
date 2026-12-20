@@ -22,7 +22,7 @@ We are the High-Performance Data Systems and Software (HPDSS) Group at the Insti
 | [**COCCL**](https://github.com/hpdss-group/COCCL) | Communication library | A collective communication library that combines compression and precision control to reduce data movement during distributed training. |
 | [**CC-Bench**](https://github.com/hpdss-group/CC-Bench) | Benchmark | A benchmark suite for evaluating compression in collective communication across HPC and AI workloads. |
 
-**Ports:** [R-COCCL](https://github.com/HYGON-AI/R-COCCL-das) is the ROCm/HIP port of COCCL for Hygon DCUs, part of the HYGON Industry Ecological Cooperation Organization (HIECO) ecosystem; its compression codec plugins are maintained in [coccl-codecs-dcu](https://github.com/hpdss-group/coccl-codecs-dcu).
+**Ports:** R-COCCL, the ROCm/HIP port of COCCL for Hygon DCUs, is open-sourced in the HYGON-AI community of the HYGON Industry Ecological Cooperation Organization (HIECO) as part of Hygon's AI computing software stack; its compression codec plugins are maintained in [coccl-codecs-dcu](https://github.com/hpdss-group/coccl-codecs-dcu).
 
 
 ### Fault Diagnosis and Recovery for Distributed Training
@@ -40,6 +40,8 @@ When a rank in a large training job slows down, hangs, or fails, CCL-D pinpoints
 | --- | --- | --- |
 | [**KVServe**](https://github.com/hpdss-group/KVServe) | Serving framework | A service-aware KV cache compression framework that reduces transfer bandwidth requirements between prefill and decode workers in disaggregated LLM serving. |
 | [**KVCompBench**](https://github.com/hpdss-group/KVCompBench) | Benchmark | Lossless KV cache compression benchmark with preprocessing auto-selection and an [interactive online report](https://hpdss-group.github.io/KVCompBench/). |
+
+**Ports:** [KVServe-das](https://github.com/HYGON-AI/KVServe-das), the Hygon HCU port of KVServe with SGLang integration, is open-sourced in the HYGON-AI community of the HYGON Industry Ecological Cooperation Organization (HIECO) as part of Hygon's AI computing software stack.
 
 ### Other ML Systems Projects
 
@@ -67,7 +69,7 @@ Our scientific data compression software is available through [**OpenSDC**](http
 | [**COCCL**](https://github.com/hpdss-group/COCCL) | 通信库 | 将压缩与精度控制融入集合通信，减少分布式训练中的数据传输量。 |
 | [**CC-Bench**](https://github.com/hpdss-group/CC-Bench) | 基准评测 | 面向高性能计算和 AI 工作负载，评估在集合通信中使用压缩的效果。 |
 
-**移植：**[R-COCCL](https://github.com/HYGON-AI/R-COCCL-das) 是 COCCL 面向海光 DCU 的 ROCm/HIP 移植，已纳入海光光合组织；其通信压缩编解码插件维护在 [coccl-codecs-dcu](https://github.com/hpdss-group/coccl-codecs-dcu)。
+**移植：**R-COCCL 是 COCCL 面向海光 DCU 的 ROCm/HIP 移植，已开源至海光光合社区（HYGON-AI），纳入海光智算软件栈；其通信压缩编解码插件维护在 [coccl-codecs-dcu](https://github.com/hpdss-group/coccl-codecs-dcu)。
 
 
 ### 分布式训练故障诊断与恢复
@@ -85,6 +87,8 @@ Our scientific data compression software is available through [**OpenSDC**](http
 | --- | --- | --- |
 | [**KVServe**](https://github.com/hpdss-group/KVServe) | 推理系统框架 | 面向预填充与解码分离的大模型推理服务，按服务需求压缩 KV 缓存，降低两阶段之间的数据传输带宽需求。 |
 | [**KVCompBench**](https://github.com/hpdss-group/KVCompBench) | 基准评测 | KV 缓存无损压缩评测基准，含预处理自动配置优选与[在线交互报告](https://hpdss-group.github.io/KVCompBench/)。 |
+
+**移植：**[KVServe-das](https://github.com/HYGON-AI/KVServe-das) 是 KVServe 面向海光 HCU 的适配版本，集成 SGLang，已开源至海光光合社区（HYGON-AI），纳入海光智算软件栈。
 
 ### 其他机器学习系统项目
 
