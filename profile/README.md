@@ -22,7 +22,7 @@ We are the High-Performance Data Systems and Software (HPDSS) Group at the Insti
 | [**COCCL**](https://github.com/hpdss-group/COCCL) | Communication library | A collective communication library that combines compression and precision control to reduce data movement during distributed training. |
 | [**CC-Bench**](https://github.com/hpdss-group/CC-Bench) | Benchmark | A benchmark suite for evaluating compression in collective communication across HPC and AI workloads. |
 
-**Ports:** R-COCCL, the ROCm/HIP port of COCCL for Hygon DCUs, is open-sourced in the HYGON-AI community of the HYGON Industry Ecological Cooperation Organization (HIECO) as part of Hygon's AI computing software stack; its compression codec plugins are maintained in [coccl-codecs-dcu](https://github.com/hpdss-group/coccl-codecs-dcu).
+[R-COCCL](https://github.com/HYGON-AI/R-COCCL-das), the ROCm/HIP port of COCCL for Hygon DCUs, is open-sourced in the HYGON-AI community of the HYGON Industry Ecological Cooperation Organization (HIECO) as part of Hygon's AI computing software stack; its compression codec plugins are maintained in [coccl-codecs-dcu](https://github.com/hpdss-group/coccl-codecs-dcu).
 
 
 ### Fault Diagnosis and Recovery for Distributed Training
@@ -69,7 +69,7 @@ Our scientific data compression software is available through [**OpenSDC**](http
 | [**COCCL**](https://github.com/hpdss-group/COCCL) | 通信库 | 将压缩与精度控制融入集合通信，减少分布式训练中的数据传输量。 |
 | [**CC-Bench**](https://github.com/hpdss-group/CC-Bench) | 基准评测 | 面向高性能计算和 AI 工作负载，评估在集合通信中使用压缩的效果。 |
 
-**移植：**R-COCCL 是 COCCL 面向海光 DCU 的 ROCm/HIP 移植，已开源至海光光合社区（HYGON-AI），纳入海光智算软件栈；其通信压缩编解码插件维护在 [coccl-codecs-dcu](https://github.com/hpdss-group/coccl-codecs-dcu)。
+**移植：**[R-COCCL](https://github.com/HYGON-AI/R-COCCL-das) 是 COCCL 面向海光 DCU 的 ROCm/HIP 移植，已开源至海光光合社区（HYGON-AI），纳入海光智算软件栈；其通信压缩编解码插件维护在 [coccl-codecs-dcu](https://github.com/hpdss-group/coccl-codecs-dcu)。
 
 
 ### 分布式训练故障诊断与恢复
